@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Church Management</title>
+<link rel="stylesheet" href="style4.css">
+</head>
+<body>
+<header>
+<h1>NEW LIFE <span>CHURCH</span></h1>
+<p>Church Administration Portal</p>
+</header>
+<section class="stats">
+<div>Members<h2 id="count">0</h2></div>
+<div>Upcoming Events<h2>3</h2></div>
+</section>
+<main>
+<h2>Register Member</h2>
+<form id="form">
+<input id="name" placeholder="Member Name" required>
+<input id="phone" type="tel" placeholder="Phone Number" required>
+<select id="group">
+<option>Choir</option>
+<option>Youth</option>
+<option>Ushering</option>
+<option>Prayer Team</option>
+<option>Other</option>
+</select>
+<button>Register</button>
+</form>
+<h2>Church Members</h2>
+<table>
+<thead><tr><th>Name</th><th>Phone</th><th>Group</th><th>Action</th></tr></thead>
+<tbody id="members"></tbody>
+</table>
+</main>
+<script src="script4.js"></script>
+</body>
+</html>
